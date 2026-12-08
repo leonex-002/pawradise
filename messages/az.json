@@ -1,0 +1,226 @@
+{
+  "brand": {
+    "name": "Pawradise",
+    "tagline": "Hər pəncəyə bir yuva, hər həyata bir ümid.",
+    "taglineEn": "Every paw deserves a paradise.",
+    "description": "Azərbaycan üzrə sahibsiz heyvanların paylaşılması, xilas edilməsi və sahibləndirilməsi platforması.",
+    "logoAlt": "Pawradise loqosu — ev, ürək, it, pişik və qayğı əli"
+  },
+  "nav": {
+    "skipToContent": "Əsas məzmuna keç",
+    "home": "Ana səhifə",
+    "animals": "Heyvanlar",
+    "map": "Xəritə",
+    "postListing": "Elan yerləşdir",
+    "shelters": "Sığınacaqlar",
+    "lostFound": "İtmiş heyvanlar",
+    "stories": "Uğur hekayələri",
+    "about": "Haqqımızda",
+    "login": "Daxil ol",
+    "register": "Qeydiyyat",
+    "openMenu": "Menyunu aç",
+    "closeMenu": "Menyunu bağla",
+    "themeLight": "İşıqlı rejimə keç",
+    "themeDark": "Qaranlıq rejimə keç"
+  },
+  "statuses": {
+    "available": "Sahibləndirilə bilər",
+    "urgent": "Təcili yuva axtarır",
+    "foster": "Müvəqqəti yuva axtarır",
+    "adopted": "Evdə",
+    "shelter": "Sığınacaq",
+    "lost": "İtmiş heyvan",
+    "demo": "DEMO"
+  },
+  "hero": {
+    "badge": "Azərbaycan üzrə heyvan sahibləndirmə platforması",
+    "title": "Onların da bir evə ehtiyacı var.",
+    "subtitle": "Pawradise ilə yeni bir dost qazan, bir həyatı dəyiş və sahibsiz heyvanlara ümid ol.",
+    "ctaAdopt": "Heyvan sahiblən",
+    "ctaPost": "Elan paylaş",
+    "ctaMap": "Xəritədə kəşf et",
+    "scrollHint": "Evə gedən yolu izləmək üçün aşağı sürüşdürün",
+    "illustrationAlt": "Yağışlı axşam küçəsində ümidlə başını qaldıran sahibsiz it və pişik illüstrasiyası"
+  },
+  "home": {
+    "tailProgressLabel": "Səhifə irəliləyişi — Evə gedən yol",
+    "categories": {
+      "badge": "Kateqoriyalar",
+      "title": "Hansı dostu axtarırsınız?",
+      "subtitle": "Azərbaycanın bütün bölgələrindən təsdiqlənmiş elanlara növ üzrə sürətli keçid.",
+      "items": {
+        "dog": {
+          "title": "İtlər",
+          "description": "Sadiq, oynaq və qayğıkeş dördayaqlı dostlar"
+        },
+        "cat": {
+          "title": "Pişiklər",
+          "description": "Mənzilə uyğun, sakit və mehriban pişiklər"
+        },
+        "other": {
+          "title": "Digər heyvanlar",
+          "description": "Dovşan, quş və digər kiçik ev heyvanları"
+        },
+        "lostFound": {
+          "title": "İtmiş və tapılmış",
+          "description": "Ailəsini axtaran heyvanlara evə qayıtmaqda kömək et"
+        }
+      },
+      "listingCountSuffix": "demo elan"
+    },
+    "urgent": {
+      "badge": "Təcili diqqət",
+      "title": "Təcili yuva axtaranlar",
+      "subtitle": "Bu dostlarımızın tezliklə isti və təhlükəsiz bir yuvaya ehtiyacı var.",
+      "viewAll": "Bütün təcili elanlar"
+    },
+    "rescueScene": {
+      "stepLabel": "Sahnə 01 — Xilas və etibar",
+      "title": "Hər xilas bir addımla başlayır.",
+      "description": "Küçədə tək qalan bir heyvanın qorxusunu əridən ilk şey uzanan mərhəmətli bir əldir. Aşağı sürüşdürdükcə inamın necə doğduğunu izləyin.",
+      "highlights": [
+        "Könüllülər və yerli icma tərəfindən təhlükəsiz xilasetmə",
+        "Hər elan üçün dəqiq ünvan əvəzinə təxmini təhlükəsiz yerləşmə",
+        "Şok təsvirlər deyil, hörmətli və ümidverici təqdimat"
+      ],
+      "illustrationAlt": "Tənha heyvana mərhəmətlə uzanan əl və güvənlə yaxınlaşan bala it illüstrasiyası"
+    },
+    "careScene": {
+      "stepLabel": "Sahnə 02 — Baytar və qayğı",
+      "title": "Təmizlik, peyvənd və yeni nəfəs",
+      "subtitle": "Xilas edilən hər heyvan yeni ailəsinə qovuşmazdan əvvəl addım-addım sağlamlıq və qayğı mərhələsindən keçir.",
+      "heartbeatLabel": "Sağlamlıq göstəricisi",
+      "steps": [
+        {
+          "id": "wash",
+          "title": "1. Yuyunma və təmizlənmə",
+          "description": "İsti su, parazitlərə qarşı qorunma və yumşaq qulluqla küçə yorğunluğu geridə qalır."
+        },
+        {
+          "id": "vaccine",
+          "title": "2. Peyvənd və müalicə",
+          "description": "Baytar nəzarəti altında zəruri peyvəndlər, sarğıların açılması və vitamin dəstəyi təmin edilir."
+        },
+        {
+          "id": "checkup",
+          "title": "3. Sağlamlıq yoxlaması",
+          "description": "Tam tibbi baxış və xarakter qiymətləndirməsindən sonra dostumuz yeni yuvasına hazır olur."
+        }
+      ],
+      "illustrationAlt": "Üç mərhələdə yuyunan, peyvənd olunan və sağalan heyvan illüstrasiyası"
+    },
+    "recent": {
+      "badge": "Son elanlar",
+      "title": "Yeni dostunu kəşf et",
+      "subtitle": "Azərbaycanın müxtəlif rayonlarından ən son əlavə olunmuş nümunə elanlar.",
+      "viewAll": "Bütün heyvanlara bax"
+    },
+    "journeyScene": {
+      "stepLabel": "Sahnə 03 — Sığınacaqdan evə yol",
+      "title": "Sığınacaqdan daimi yuvaya uzanan yol",
+      "subtitle": "Hər mərhələ xəritəmizdəki rəng nişanı ilə eynidir — sürüşdürdükcə kiçik dostumuzun evə doğru irəliləyişini izləyin.",
+      "stages": [
+        {
+          "id": "shelter",
+          "badge": "Sığınacaq",
+          "title": "Təhlükəsiz ilk dayanacaq",
+          "description": "Könüllülər və tərəfdaş sığınacaqlar heyvana qida, su və ilkin baytar baxımı verir."
+        },
+        {
+          "id": "foster",
+          "badge": "Müvəqqəti yuva",
+          "title": "Ev mühitinə uyğunlaşma",
+          "description": "Müvəqqəti himayəçi ailə yanında heyvan sosiallaşır, insanlara yenidən güvənməyi öyrənir."
+        },
+        {
+          "id": "adopted",
+          "badge": "Daimi ev",
+          "title": "Əbədi sevgi və yuva",
+          "description": "Məsuliyyətli sahibləndirmə ilə bir ömürlük dostluq başlayır."
+        }
+      ]
+    },
+    "stats": {
+      "badge": "İnam və şəffaflıq",
+      "demoNotice": "Demo məlumat — nümunə göstəricilər",
+      "title": "Birlikdə böyüyən ümid rəqəmləri",
+      "items": [
+        { "id": "adopted", "value": 428, "suffix": "+", "label": "Sahibləndirilən heyvan" },
+        { "id": "active", "value": 36, "suffix": "", "label": "Aktiv elan (14 region)" },
+        { "id": "shelters", "value": 12, "suffix": "", "label": "Tərəfdaş sığınacaq" },
+        { "id": "volunteers", "value": 190, "suffix": "+", "label": "Fəal könüllü" }
+      ]
+    },
+    "stories": {
+      "badge": "Uğur hekayələri",
+      "title": "Yuvasını tapanların xoşbəxtliyi",
+      "subtitle": "Əvvəl küçədə tənha, indi isə sevgi dolu ailələrinin bir parçası olan dostlarımız.",
+      "viewAll": "Bütün uğur hekayələri",
+      "beforeLabel": "Xilas anı",
+      "afterLabel": "Yeni evində"
+    },
+    "homecomingScene": {
+      "stepLabel": "Sahnə 04 — Evə qayıdış",
+      "title": "Pəncərədəki işıq artıq onun üçün yanır.",
+      "subtitle": "Pəncə izləri evin qapısında bitir. Bu gün siz də bir sahibsiz heyvanın hekayəsini dəyişə bilərsiniz.",
+      "ctaAdopt": "Heyvan sahiblən",
+      "ctaMap": "Azərbaycan xəritəsinə bax",
+      "illustrationAlt": "İsti işıqlı ev pəncərəsində xoşbəxt oturan it və pişik illüstrasiyası"
+    },
+    "aiMatch": {
+      "badge": "Demo rejimi: qaydaya əsaslanan tövsiyə",
+      "title": "Həyat tərzinizə ən uyğun dostu tapın",
+      "description": "6 qısa sualla mənzil şəraitinizə, aktivlik səviyyənizə və təcrübənizə uyğun it və ya pişiyi seçin. AI API açarı olmadan da qaydaya əsaslanan sistemlə işləyir.",
+      "cta": "Uyğunluq testinə başla"
+    },
+    "communityCallout": {
+      "badge": "Demo rejimi — real ödəniş qəbul edilmir",
+      "title": "Könüllü ol və ya sığınacaqlara dəstək göstər",
+      "description": "Yem, müalicə və müvəqqəti yuva dəstəyi ilə daha çox canlının həyatına toxun. Hazırda ianə bölməsi şəffaf demo rejimindədir.",
+      "ctaDonate": "Kampaniyalara bax (Demo)",
+      "ctaEmergency": "Təcili xilasetmə"
+    },
+    "card": {
+      "vaccinated": "Peyvəndli",
+      "notVaccinated": "Peyvənd gözləyir",
+      "viewDetails": "Ətraflı bax",
+      "addFavorite": "Sevimlilərə əlavə et",
+      "removeFavorite": "Sevimlilərdən çıxar",
+      "favoriteAuthTitle": "Sevimliləri yadda saxlamaq üçün daxil olun",
+      "favoriteAuthDescription": "Bəyəndiyiniz heyvanları şəxsi siyahınızda saxlamaq və status yeniləmələrini izləmək üçün hesabınıza daxil olun və ya qeydiyyatdan keçin.",
+      "male": "Erkək",
+      "female": "Dişi"
+    }
+  },
+  "footer": {
+    "mission": "Azərbaycanın bütün bölgələrində sahibsiz heyvanlarla onları sevgi ilə qəbul edəcək insanları birləşdiririk.",
+    "exploreTitle": "Kəşf et",
+    "communityTitle": "İcma",
+    "legalTitle": "Qaydalar və hüquq",
+    "legalNotice": "Qeyd: Hüquqi sənədlər (Qaydalar, Məxfilik siyasəti, İstifadə şərtləri) nümunə xarakterlidir və canlı fəaliyyətdən əvvəl hüquqşünas tərəfindən yoxlanmalıdır.",
+    "animalWelfareNote": "Azərbaycan Respublikasında heyvanlara qarşı qəddar rəftar qanunla qadağandır. Sahiblənmə ömürlük məsuliyyətdir.",
+    "sleeperCaption": "Sakit yuxu — hər dostun haqqıdır.",
+    "links": {
+      "rules": "Platforma qaydaları",
+      "privacy": "Məxfilik siyasəti",
+      "terms": "İstifadə şərtləri",
+      "emergency": "Təcili xilasetmə",
+      "match": "Uyğun heyvan tap (AI)",
+      "donate": "Dəstək ol (Demo)"
+    },
+    "copyright": "© {year} Pawradise. Bütün hüquqlar qorunur."
+  },
+  "ui": {
+    "loading": "Yüklənir...",
+    "close": "Bağla",
+    "resetFilters": "Filtrləri sıfırla",
+    "retry": "Yenidən yoxla",
+    "backHome": "Ana səhifəyə qayıt",
+    "notFoundTitle": "Axtardığınız səhifə tapılmadı",
+    "notFoundDescription": "Ola bilər ki, bu elan artıq yeni yuvasını tapıb və ya ünvan dəyişdirilib.",
+    "errorTitle": "Gözlənilməz xəta baş verdi",
+    "errorDescription": "Narahat olmayın, məlumatlarınız təhlükəsizdir. Səhifəni yeniləyib yenidən cəhd edin.",
+    "comingSoonBadge": "Növbəti mərhələdə hazırlanır",
+    "comingSoonDescription": "Bu bölmə plana uyğun olaraq növbəti mərhələdə tam funksional şəkildə əlavə olunacaq."
+  }
+}

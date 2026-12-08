@@ -1,0 +1,2 @@
+export const MAX_ANIMAL_PHOTO_BYTES = 5 * 1024 * 1024; // 5 MB
+export const MAX_ANIMAL_PHOTOS_PER_LISTING = 8;

@@ -1,0 +1,222 @@
+/* ==========================================================================
+   Pawradise — Scroll-driven Animations ("Evə gedən yol" — Bölmə 2A)
+   Əsas qat: Native CSS animation-timeline: scroll() / view()
+   Yalnız compositor xassələri: transform, opacity, clip-path, stroke-dashoffset
+   ========================================================================== */
+
+@keyframes paw-tail-wag {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(10deg); }
+  75% { transform: rotate(-9deg); }
+}
+
+@keyframes sleeper-breathe {
+  0%, 100% { transform: scaleY(1) translateY(0); }
+  50% { transform: scaleY(1.045) translateY(-1.5px); }
+}
+
+@keyframes gentle-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+.paw-tail-wag {
+  transform-origin: 14px 12px;
+  animation: paw-tail-wag 2.2s ease-in-out infinite;
+}
+
+.paw-sleeper-body {
+  transform-origin: center bottom;
+  animation: sleeper-breathe 4.2s ease-in-out infinite;
+}
+
+.paw-gentle-float {
+  animation: gentle-float 5.5s ease-in-out infinite;
+}
+
+/* Native CSS Scroll-driven Animations (Chrome/Edge/Safari TP+) */
+@supports (animation-timeline: scroll()) and (animation-timeline: view()) {
+  @keyframes paw-card-reveal {
+    from {
+      opacity: 0.15;
+      transform: translateY(28px) scale(0.975);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  @keyframes paw-peek-ears {
+    0% {
+      opacity: 0;
+      transform: translateY(16px) scale(0.86);
+    }
+    45% {
+      opacity: 1;
+      transform: translateY(-10px) scale(1.03);
+    }
+    100% {
+      opacity: 0;
+      transform: translateY(8px) scale(0.92);
+    }
+  }
+
+  @keyframes paw-rescue-hand {
+    from {
+      opacity: 0.4;
+      transform: translateX(-44px) translateY(10px) rotate(-4deg);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0) translateY(0) rotate(0deg);
+    }
+  }
+
+  @keyframes paw-rescue-pet {
+    from {
+      opacity: 0.6;
+      transform: translateX(36px) scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0) scale(1);
+    }
+  }
+
+  @keyframes paw-window-glow {
+    0%, 35% {
+      opacity: 0.12;
+      transform: scale(0.94);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes paw-hero-lift {
+    from {
+      transform: translateY(0px) rotate(0deg);
+    }
+    to {
+      transform: translateY(-14px) rotate(-3deg);
+    }
+  }
+
+  @keyframes paw-hero-bg {
+    from {
+      transform: translateY(0px);
+    }
+    to {
+      transform: translateY(28px);
+    }
+  }
+
+  @keyframes paw-hero-leaves {
+    from {
+      transform: translateY(0px);
+    }
+    to {
+      transform: translateY(-24px);
+    }
+  }
+
+  @keyframes paw-trail-draw {
+    from {
+      stroke-dashoffset: 2400;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  .css-scroll-card {
+    animation: paw-card-reveal ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 42%;
+  }
+
+  .css-scroll-peek {
+    animation: paw-peek-ears ease-out both;
+    animation-timeline: view();
+    animation-range: entry 5% entry 65%;
+  }
+
+  .css-scroll-rescue-hand {
+    animation: paw-rescue-hand ease-out both;
+    animation-timeline: view();
+    animation-range: entry 5% cover 48%;
+  }
+
+  .css-scroll-rescue-pet {
+    animation: paw-rescue-pet ease-out both;
+    animation-timeline: view();
+    animation-range: entry 5% cover 48%;
+  }
+
+  .css-scroll-window-glow {
+    animation: paw-window-glow ease-out both;
+    animation-timeline: view();
+    animation-range: entry 20% cover 65%;
+  }
+
+  .css-scroll-hero-head {
+    animation: paw-hero-lift linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0px 420px;
+  }
+
+  .css-scroll-hero-bg {
+    animation: paw-hero-bg linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0px 520px;
+  }
+
+  .css-scroll-hero-leaves {
+    animation: paw-hero-leaves linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0px 480px;
+  }
+
+  .css-scroll-paw-trail {
+    stroke-dasharray: 2400;
+    stroke-dashoffset: 2400;
+    animation: paw-trail-draw linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 2% 92%;
+  }
+}
+
+/* Mobil optimizasiya: ağır parallaks qatlarını yüngülləşdir */
+@media (max-width: 767px) {
+  .css-scroll-hero-leaves {
+    animation: none;
+    transform: none;
+  }
+}
+
+/* Məcburi əlçatanlıq: prefers-reduced-motion zamanı bütün scroll və mikro animasiyalar dayanır */
+@media (prefers-reduced-motion: reduce) {
+  .paw-tail-wag,
+  .paw-sleeper-body,
+  .paw-gentle-float,
+  .css-scroll-card,
+  .css-scroll-peek,
+  .css-scroll-rescue-hand,
+  .css-scroll-rescue-pet,
+  .css-scroll-window-glow,
+  .css-scroll-hero-head,
+  .css-scroll-hero-bg,
+  .css-scroll-hero-leaves,
+  .css-scroll-paw-trail {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+    stroke-dashoffset: 0 !important;
+  }
+
+  .css-scroll-peek {
+    opacity: 0 !important;
+  }
+}

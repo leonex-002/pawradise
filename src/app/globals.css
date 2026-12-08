@@ -1,0 +1,159 @@
+@import "tailwindcss";
+@import "../styles/scroll-animations.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #FFF8EE;
+  --surface: #FFFFFF;
+  --surface-elevated: #FFFDF9;
+  --primary: #245C46;
+  --primary-hover: #1C4A38;
+  --primary-soft: #DDEFE4;
+  --accent: #F4A261;
+  --accent-hover: #E58C44;
+  --accent-soft: #FDEBD9;
+  --text: #222222;
+  --text-muted: #55615B;
+  --border: #E5DDD0;
+
+  /* Status tokens (xəritə markerləri ilə eyni) */
+  --status-available: #245C46;
+  --status-available-soft: #DDEFE4;
+  --status-urgent: #C83E3B;
+  --status-urgent-soft: #FDE8E8;
+  --status-foster: #7B4B94;
+  --status-foster-soft: #F1E7F7;
+  --status-shelter: #2A6F97;
+  --status-shelter-soft: #E1F0F8;
+  --status-lost: #D97724;
+  --status-lost-soft: #FEF0E2;
+  --status-adopted: #52615A;
+  --status-adopted-soft: #E8ECEA;
+
+  /* Radius & Shadow */
+  --radius-card: 24px;
+  --radius-button: 999px;
+  --radius-input: 14px;
+  --shadow-soft: 0 8px 30px rgba(36, 92, 70, 0.10);
+  --shadow-card-hover: 0 14px 36px rgba(36, 92, 70, 0.15);
+}
+
+.dark {
+  --bg: #121A16;
+  --surface: #1B2620;
+  --surface-elevated: #223029;
+  --primary: #6FCF97;
+  --primary-hover: #83D9A6;
+  --primary-soft: #1F3329;
+  --accent: #F4A261;
+  --accent-hover: #F7B47E;
+  --accent-soft: #35271C;
+  --text: #F3EFE6;
+  --text-muted: #B6C2BC;
+  --border: #2C3D34;
+
+  /* Status tokens Dark (WCAG AA kontrast) */
+  --status-available: #6FCF97;
+  --status-available-soft: #1F3329;
+  --status-urgent: #F87171;
+  --status-urgent-soft: #3B1F21;
+  --status-foster: #C084FC;
+  --status-foster-soft: #2E213A;
+  --status-shelter: #60A5FA;
+  --status-shelter-soft: #1D2E42;
+  --status-lost: #FBBF24;
+  --status-lost-soft: #3A2C18;
+  --status-adopted: #A3B1AA;
+  --status-adopted-soft: #26312C;
+
+  --shadow-soft: 0 8px 30px rgba(0, 0, 0, 0.32);
+  --shadow-card-hover: 0 14px 36px rgba(0, 0, 0, 0.45);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-foreground: var(--text);
+  --color-muted: var(--text-muted);
+  --color-border: var(--border);
+
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-heading: var(--font-fraunces), Georgia, serif;
+
+  --radius-card: var(--radius-card);
+  --radius-button: var(--radius-button);
+  --radius-input: var(--radius-input);
+
+  --shadow-soft: var(--shadow-soft);
+  --shadow-card-hover: var(--shadow-card-hover);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading);
+  letter-spacing: -0.015em;
+}
+
+/* Görünən fokus halqası (WCAG əlçatanlıq) */
+:focus-visible {
+  outline: 2.5px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Skip to content link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 100;
+  background: var(--primary);
+  color: #FFFFFF;
+  padding: 12px 20px;
+  border-radius: var(--radius-button);
+  font-weight: 600;
+  transition: transform 0.2s ease;
+}
+
+.dark .skip-link {
+  color: #121A16;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
